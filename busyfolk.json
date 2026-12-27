@@ -1,0 +1,204 @@
+{
+  "updated": "2026-12-27",
+  "insurance": {
+    "car": {
+      "from": 26,
+      "to": 22,
+      "best": 25
+    },
+    "home": {
+      "from": 25,
+      "to": 5,
+      "best": 15
+    }
+  },
+  "compare": {
+    "Car": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/car-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "Confused.com",
+        "url": "https://www.confused.com/car-insurance",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/car-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Home": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/home-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "Confused.com",
+        "url": "https://www.confused.com/home-insurance",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/home-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Pet": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/pet-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/pet-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Van": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/van-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/van-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Travel": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/travel-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/travel-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Life": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/life-insurance/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/life-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Landlord": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/landlord-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Business": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/business-insurance/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Insurance": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Energy": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/energy/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/gas-and-electricity/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "The Energy Shop",
+        "url": "https://www.theenergyshop.com/",
+        "note": "",
+        "affiliate": ""
+      }
+    ],
+    "Broadband": [
+      {
+        "name": "Broadband Genie",
+        "url": "https://www.broadband.co.uk/",
+        "note": "Accredited by Ofcom",
+        "affiliate": ""
+      },
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/broadband/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/broadband/",
+        "note": "Accredited by Ofcom",
+        "affiliate": ""
+      }
+    ],
+    "Mobile": [
+      {
+        "name": "Compare the Market",
+        "url": "https://www.comparethemarket.com/mobile-phones/",
+        "note": "",
+        "affiliate": ""
+      },
+      {
+        "name": "MoneySuperMarket",
+        "url": "https://www.moneysupermarket.com/mobile-phones/",
+        "note": "Accredited by Ofcom",
+        "affiliate": ""
+      },
+      {
+        "name": "SIM Only Finder",
+        "url": "https://www.simonlyfinder.co.uk/",
+        "note": "Accredited by Ofcom",
+        "affiliate": ""
+      }
+    ]
+  },
+  "earns": []
+}
